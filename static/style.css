@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.products {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    width: 180px;
+    box-shadow: 0 0 5px gray;
+}
+
+.btn {
+    display: inline-block;
+    background: green;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+}
