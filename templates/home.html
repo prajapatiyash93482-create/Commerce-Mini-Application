@@ -1,14 +1,17 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h2>Products</h2>
+<h2 class="section-title">Recommended for You</h2>
 
 <div class="products">
     {% for product in products %}
     <div class="card">
+        <img src="https://via.placeholder.com/200" alt="product">
+
         <h3>{{ product.name }}</h3>
-        <p>₹{{ product.price }}</p>
-        <a href="/product/{{ product.id }}">View Details</a>
+        <p class="price">₹{{ product.price }}</p>
+
+        <a href="/product/{{ product.id }}" class="btn">View Product</a>
     </div>
     {% endfor %}
 </div>
